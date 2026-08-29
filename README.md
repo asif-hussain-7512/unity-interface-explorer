@@ -1,18 +1,20 @@
-# Unity Interface Explorer
-
-## Unity Version
-
-Unity 6 (Insert exact version here)
+# Unity Engine 6 Installation and Interface Exploration
 
 ## Project Name
 
 UnityInterfaceExplorer
 
-## Task Overview
+## Unity Version Used
 
-This project was created as part of the Unity Engine installation and interface exploration task.
+Unity 6
 
-## Unity Interface Components Explored
+## Task Summary
+
+For this task, I installed Unity Hub and Unity Engine 6 and created my first Unity project. I selected the project template and explored the main components of the Unity Editor.
+
+## Unity Interface Explored
+
+I explored the following sections of the Unity interface:
 
 * Scene View
 * Hierarchy Window
@@ -22,8 +24,8 @@ This project was created as part of the Unity Engine installation and interface 
 
 ## First Impressions
 
-Unity provides a well-organized development environment with dedicated panels for scene editing, asset management, and object inspection. The interface is intuitive and offers powerful tools for both beginner and advanced game developers.
+My first impression of the Unity interface is that it is powerful and well-organized. The different windows make it possible to manage game objects, assets, and object properties efficiently. Although the interface has many features, the main sections become easier to understand after exploring them. I am excited to learn more about creating games and interactive applications using Unity.
 
 ## Screenshot
 
-The repository includes a screenshot of the Unity Editor showing the project name and interface layout.
+The repository includes a screenshot of the Unity opening screen with the project name visible.
